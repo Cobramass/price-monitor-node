@@ -1,0 +1,17 @@
+{
+  "name": "price-monitor-demo",
+  "version": "1.0.0",
+  "description": "Portfolio demo: scheduled price & stock monitoring with change-detection. Production-shaped scraper (retry/backoff, concurrency, polite rate-limiting) delivering clean JSON/CSV + a diff report between runs.",
+  "type": "module",
+  "main": "scrape.js",
+  "scripts": {
+    "start": "node scrape.js",
+    "scan": "node scrape.js"
+  },
+  "keywords": ["web-scraping", "price-monitoring", "competitor-monitoring", "change-detection", "data-feed"],
+  "author": "Matthew Daly",
+  "license": "MIT",
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  }
+}
