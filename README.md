@@ -1,6 +1,6 @@
 # Price & Stock Monitor — demo
 
-A small, production-shaped **price / competitor monitoring** tool: it scrapes a product
+A small **price / competitor monitoring** tool: it scrapes a product
 catalogue on a schedule, delivers clean structured data (JSON + CSV), and — the part that
 actually matters to a client — **tells you what changed since last time**: price moves,
 stock flips, new and removed products.
